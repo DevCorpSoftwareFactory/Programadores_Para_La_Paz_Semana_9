@@ -1,0 +1,236 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Colores personalizados
+\definecolor{azulgit}{RGB}{24,80,50}
+\definecolor{grisclaro}{RGB}{245,245,245}
+
+% Configuración de hipervínculos
+\hypersetup{
+    colorlinks=true,
+    linkcolor=azulgit,
+    urlcolor=azulgit,
+    citecolor=azulgit
+}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\textcolor{azulgit}{\small Programadores Por La Paz}}
+\fancyhead[R]{\textcolor{azulgit}{\small Semana 9}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Títulos
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{azulgit}}
+  {\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{azulgit!80!black}}
+  {\thesubsection}{1em}{}
+
+\begin{document}
+
+% Título
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    
+    {\Huge\bfseries\textcolor{azulgit}{DOCUMENTO DE PRESENTACIÓN}\\[0.5cm]}
+    {\Large\textcolor{azulgit!70!black}{Tarea Semana 9}}\\[1cm]
+    
+    \vspace{1cm}
+    
+    {\Large Servidores, Node.js, Express, Puertos, Logs y Estabilidad}\\[2cm]
+    
+    \vspace{2cm}
+    
+    {\large\textbf{Programa:}}\\
+    {\large Programadores Por La Paz}\\[1.5cm]
+    
+    {\large\textbf{Universidad de Cartagena}}\\[2cm]
+    
+    \vfill
+    
+    {\large\textbf{Estudiante:}}\\
+    {\Large Devin Polanco Romero}\\[1cm]
+    
+    {\large Junio 2026}
+    
+\end{titlepage}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Contenido principal
+\section{Información General}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|>{\bfseries}l|l|}
+\hline
+\textbf{Campo} & \textbf{Detalle} \\
+\hline
+Estudiante & Devin Polanco Romero \\
+\hline
+Programa & Programadores Por La Paz \\
+\hline
+Institución & Universidad de Cartagena \\
+\hline
+Actividad & Tarea Semana 9 \\
+\hline
+Tema & Servidores, Node.js, Express, Puertos, Logs y Estabilidad \\
+\hline
+Fecha & Junio 2026 \\
+\hline
+\end{tabular}
+\caption{Información de la actividad}
+\end{table}
+
+\section{Enlace del Repositorio}
+
+El desarrollo de la actividad fue publicado en el siguiente repositorio de GitHub:
+
+\vspace{0.5cm}
+
+\begin{center}
+\large
+\url{https://github.com/DevCorpSoftwareFactory/Programadores_Para_La_Paz_Semana_9}
+\end{center}
+
+\vspace{0.5cm}
+
+\noindent La carpeta \texttt{semana9} contiene todos los archivos solicitados para la entrega de la actividad.
+
+\section{Objetivo de la Semana}
+
+Comprender cómo funciona un \textbf{servidor} para aplicaciones Node.js, conocer los \textbf{componentes básicos} de un entorno servidor, aprender a ejecutar servicios de forma controlada y aplicar medidas básicas de \textbf{seguridad y estabilidad}.
+
+\section{Desarrollo de la Actividad}
+
+\subsection{Preguntas de Selección Múltiple}
+
+Se respondieron cuatro preguntas sobre servidores y estabilidad:
+
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{¿Qué es un servidor en una aplicación web?} \\
+    Respuesta: Un sistema que ejecuta aplicaciones y responde solicitudes de los usuarios.
+    
+    \item \textbf{¿Qué significa que un servidor escuche en un puerto?} \\
+    Respuesta: Que el servidor está esperando solicitudes en una dirección específica.
+    
+    \item \textbf{¿Qué elemento es importante para la estabilidad?} \\
+    Respuesta: Monitorear ejecución y registrar errores.
+    
+    \item \textbf{¿Qué son los logs en un servidor?} \\
+    Respuesta: Archivos que registran la actividad y eventos del sistema.
+\end{enumerate}
+
+\subsection{Servidor Node.js con Express}
+
+Se creó un servidor con dos rutas:
+
+\begin{description}
+    \item[GET /] Confirma que el servidor está activo y funcionando.
+    \item[GET /estado] Devuelve un JSON con el estado del servidor y el nombre del servicio.
+\end{description}
+
+\subsection{Resultados de Pruebas}
+
+Se probaron ambas rutas desde el navegador:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Ruta} & \textbf{Método} & \textbf{Resultado} \\
+\hline
+/ & GET & Servidor activo y funcionando \\
+\hline
+/estado & GET & \{``estado'':``Servidor funcionando''\} \\
+\hline
+\end{tabular}
+\caption{Resultados de pruebas de cada ruta}
+\end{table}
+
+\subsection{Componentes del Servidor}
+
+Se identificaron los elementos fundamentales de un entorno servidor:
+
+\begin{itemize}
+    \item Sistema operativo: administra el hardware y permite ejecutar programas.
+    \item Node.js: entorno de ejecución de JavaScript en el servidor.
+    \item Aplicación server.js: código que define las rutas y lógica del servidor.
+    \item Puerto: número que identifica el canal de comunicación del servidor.
+    \item Logs: registros de actividad que permiten monitorear y diagnosticar.
+\end{itemize}
+
+\subsection{Reflexión}
+
+Se desarrolló una reflexión sobre la importancia de la estabilidad en servidores comunitarios, destacando:
+
+\begin{itemize}
+    \item La estabilidad garantiza la continuidad del servicio
+    \item Los logs permiten detectar y resolver errores
+    \item La seguridad protege la confianza de los usuarios
+    \item Un servidor confiable fortalece la participación comunitaria
+\end{itemize}
+
+\section{Archivos Entregados}
+
+La carpeta \texttt{semana9} contiene los siguientes archivos:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Archivo} & \textbf{Contenido} \\
+\hline
+preguntas-semana9.txt & Respuestas de selección múltiple \\
+\hline
+server.js & Servidor con rutas / y /estado \\
+\hline
+ejecucion-servidor.txt & Resultados de ejecución del servidor \\
+\hline
+componentes-servidor.txt & Explicación de componentes del servidor \\
+\hline
+reflexion-semana9.txt & Reflexión sobre estabilidad \\
+\hline
+package.json & Configuración del proyecto Node.js \\
+\hline
+\end{tabular}
+\caption{Archivos de la actividad}
+\end{table}
+
+\section{Conclusiones}
+
+\begin{itemize}
+    \item Se comprendió cómo funciona un servidor para aplicaciones Node.js.
+    \item Se identificaron los componentes básicos de un entorno servidor.
+    \item Se practicó la ejecución controlada de un servidor con Express.
+    \item Se reconoció la importancia de logs y monitoreo para la estabilidad.
+\end{itemize}
+
+\section{Referencias}
+
+\begin{itemize}
+    \item Documentación de Node.js: \url{https://nodejs.org/en/docs/}
+    \item Documentación de Express: \url{https://expressjs.com/}
+    \item Guía de inicio de Node.js: \url{https://nodejs.org/en/docs/guides/getting-started-guide}
+\end{itemize}
+
+\end{document}

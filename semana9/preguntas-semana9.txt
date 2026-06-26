@@ -1,0 +1,64 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           RESPUESTAS - TAREA SEMANA 9                         ║
+║           Programadores Por La Paz                            ║
+║           Servidores, Node.js, Express, Puertos, Logs         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 1                                                   │
+│  ¿Qué es un servidor en una aplicación web?                   │
+├───────────────────────────────────────────────────────────────┤
+│  A. Un computador que solo guarda archivos                    │
+│  B. Un sistema que ejecuta aplicaciones y responde            │
+│     solicitudes de los usuarios                               │
+│  C. Un navegador de internet                                  │
+│  D. Un archivo del sistema                                    │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 2                                                   │
+│  ¿Qué significa que un servidor escuche en un puerto?         │
+├───────────────────────────────────────────────────────────────┤
+│  A. Que el servidor está conectado a un cable                 │
+│  B. Que el servidor está esperando solicitudes en una         │
+│     dirección específica                                      │
+│  C. Que el servidor está apagado                              │
+│  D. Que el servidor guarda información                        │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 3                                                   │
+│  ¿Cuál de los siguientes elementos es importante para la      │
+│  estabilidad de un servidor?                                  │
+├───────────────────────────────────────────────────────────────┤
+│  A. No revisar el sistema                                     │
+│  B. Monitorear ejecución y registrar errores                  │
+│  C. Compartir todas las credenciales                          │
+│  D. Eliminar registros del sistema                            │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: B                                               │
+└───────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA 4                                                   │
+│  ¿Qué son los logs en un servidor?                            │
+├───────────────────────────────────────────────────────────────┤
+│  A. Archivos que registran la actividad y eventos del         │
+│     sistema                                                   │
+│  B. Programas para instalar software                          │
+│  C. Archivos de imágenes                                      │
+│  D. Un navegador web                                          │
+├───────────────────────────────────────────────────────────────┤
+│  ✔ RESPUESTA: A                                               │
+└───────────────────────────────────────────────────────────────┘
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 9 - Junio 2026
+═════════════════════════════════════════════════════════════════

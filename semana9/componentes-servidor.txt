@@ -1,0 +1,79 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           COMPONENTES DEL SERVIDOR - TAREA SEMANA 9           ║
+║           Programadores Por La Paz                            ║
+║           Servidores, Node.js, Express, Puertos, Logs         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🖥️ 1. SISTEMA OPERATIVO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El sistema operativo es la base de cualquier servidor. Administra
+el hardware (procesador, memoria, disco) y permite ejecutar
+programas como Node.js. En entornos de servidor se utilizan
+sistemas como Linux (Ubuntu, Debian) por su estabilidad, seguridad
+y bajo consumo de recursos. Sin un sistema operativo, el servidor
+no podría funcionar.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 2. NODE.JS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Node.js es el entorno de ejecución que permite correr código
+JavaScript fuera del navegador. En un servidor, Node.js recibe
+las solicitudes HTTP, ejecuta la lógica de la aplicación y
+devuelve respuestas a los usuarios. Es el motor que hace
+funcionar aplicaciones web como las que se han creado en las
+semanas anteriores.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📄 3. APLICACIÓN server.js
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El archivo server.js contiene el código de la aplicación que
+define las rutas, la lógica de negocio y las respuestas que el
+servidor enviará a los usuarios. Es el archivo principal que
+se ejecuta con node server.js y el que contiene toda la
+funcionalidad del servicio web.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔌 4. PUERTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Un puerto es un número que identifica un canal de comunicación
+a través del cual el servidor recibe y envía datos. En nuestro
+caso, el puerto 3000 es el canal por el cual los usuarios
+acceden al servidor. Cada servicio debe usar un puerto diferente
+para evitar conflictos. El puerto 3000 es el más común para
+desarrollo con Express.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📋 5. LOGS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Los logs son registros de actividad que el servidor guarda para
+documentar eventos, errores y solicitudes recibidas. Permiten
+monitorear el funcionamiento del sistema, detectar problemas a
+tiempo y realizar auditorías de seguridad. En un servidor
+comunitario, los logs son esenciales para mantener la estabilidad
+y la trazabilidad de las acciones realizadas.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RELACIÓN ENTRE COMPONENTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Sistema operativo → Administra el hardware
+  Node.js → Ejecuta JavaScript en el servidor
+  server.js → Define la lógica de la aplicación
+  Puerto → Canal de comunicación con los usuarios
+  Logs → Registran actividad para monitoreo y auditoría
+
+  Todos trabajan juntos para que una plataforma comunitaria
+  funcione de manera estable, segura y confiable.
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 9 - Junio 2026
+═════════════════════════════════════════════════════════════════

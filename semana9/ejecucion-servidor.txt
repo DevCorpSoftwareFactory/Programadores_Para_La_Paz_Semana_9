@@ -1,0 +1,74 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           EJECUCIÓN DEL SERVIDOR - TAREA SEMANA 9             ║
+║           Programadores Por La Paz                            ║
+║           Servidores, Node.js, Express, Puertos, Logs         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 EJECUCIÓN: node server.js
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Qué ocurre cuando ejecutas node server.js?
+    → Node.js inicia el entorno de ejecución de JavaScript
+    → Express carga la aplicación definida en server.js
+    → El servidor comienza a escuchar solicitudes en el puerto 3000
+    → Aparece el mensaje en la terminal:
+
+      Servidor ejecutándose en puerto 3000
+
+¿Qué significa esto?
+    → El servidor está activo y esperando conexiones
+    → Cualquier solicitud a http://localhost:3000 será procesada
+    → El servidor funcionará mientras la terminal esté ejecutando
+      el proceso (no se detiene hasta Ctrl + C)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 PRUEBA: GET /
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  URL: http://localhost:3000
+  Método: GET
+
+  → Response:
+    Status: 200 OK
+    Body: Servidor activo y funcionando
+
+  Explicación:
+    Al visitar la ruta principal, el servidor responde con un
+    texto plano confirmando que está activo.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📡 PRUEBA: GET /estado
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  URL: http://localhost:3000/estado
+  Método: GET
+
+  → Response:
+    Status: 200 OK
+    Body:
+    {
+      "estado": "Servidor funcionando",
+      "servicio": "API comunitaria"
+    }
+
+  Explicación:
+    Esta ruta devuelve un objeto JSON que describe el estado
+    actual del servidor y el nombre del servicio que ofrece.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 RESUMEN DE EJECUCIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1. Se ejecuta: node server.js
+  2. Mensaje en terminal: Servidor ejecutándose en puerto 3000
+  3. Se visita http://localhost:3000 → Respuesta: Servidor activo
+  4. Se visita http://localhost:3000/estado → JSON con estado
+  5. El servidor permanece activo hasta detenerlo con Ctrl + C
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 9 - Junio 2026
+═════════════════════════════════════════════════════════════════

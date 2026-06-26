@@ -1,0 +1,54 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           REFLEXIÓN - TAREA SEMANA 9                          ║
+║           Programadores Por La Paz                            ║
+║           Servidores, Node.js, Express, Puertos, Logs         ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│  PREGUNTA:                                                    │
+│  ¿Por qué es importante que las plataformas tecnológicas      │
+│  que usan las comunidades funcionen de manera estable y       │
+│  segura en un servidor?                                       │
+└───────────────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📝 MI REFLEXIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Es fundamental que las plataformas tecnológicas comunitarias
+funcionen de manera estable porque cuando un servidor falla, los
+ciudadanos no pueden enviar reportes, consultar información o
+participar en procesos comunitarios, lo cual afecta directamente
+la confianza y la continuidad del servicio. Una plataforma que
+se cae frecuentemente genera frustración y desinterés en los
+usuarios.
+
+La seguridad del servidor también es crítica porque estas
+plataformas manejan datos sensibles de los ciudadanos. Si el
+servidor no está protegido, podría ser vulnerable a ataques que
+expongan información privada o manipulen los registros de la
+comunidad, comprometiendo la integridad de todo el sistema.
+
+Además, el uso de logs y monitoreo permite detectar problemas a
+tiempo y tomar medidas correctivas antes de que afecten a los
+usuarios. Cuando una comunidad tiene una plataforma estable y
+segura, fortalece su capacidad de organización, mejora la
+participación ciudadana y demuestra que la tecnología puede ser
+un aliado confiable para el desarrollo social.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 PUNTOS CLAVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ La estabilidad garantiza la continuidad del servicio
+  ✓ La seguridad protege datos sensibles de los ciudadanos
+  ✓ Los logs permiten detectar y resolver errores a tiempo
+  ✓ Un servidor confiable fortalece la participación comunitaria
+  ✓ La tecnología debe ser un aliado confiable para la comunidad
+
+═════════════════════════════════════════════════════════════════
+  Estudiante: Devin Polanco Romero
+  Programa: Programadores Por La Paz
+  Universidad de Cartagena
+  Semana 9 - Junio 2026
+═════════════════════════════════════════════════════════════════
